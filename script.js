@@ -3,8 +3,9 @@ let score2 = 0;
 let rounds = 0;
 const maxRounds = 5;
 
-document.getElementById("rollBtn").addEventListener("click", rollDice);
-document.getElementById("resetBtn").addEventListener("click", resetGame);
+document.querySelector(".roll").addEventListener("click", rollDice);
+document.querySelector(".reset").addEventListener("click", resetGame);
+
 
 function rollDice() {
   if (rounds >= maxRounds) {
